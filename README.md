@@ -118,16 +118,16 @@ O sistema foi desenvolvido com validações robustas:
 ✅ Lida com arquivo JSON corrompido
 ✅ Trata entradas não numéricas
 ```
-<br>👨‍💻 Autor<br>
-<br>Richard Teixeira<br>
+👨‍💻 Autor  
+Richard Teixeira  
 
-<br>Estudante de Sistemas de Informação apaixonado por tecnologia.<br>
-<br>📚 Atualmente: Python, JSON<br>
-<br>🎯 Meta: Primeira oportunidade como desenvolvedor<br>
+Estudante de Sistemas de Informação apaixonado por tecnologia.
+📚 Atualmente: Python, JSON
+🎯 Meta: Primeira oportunidade como desenvolvedor
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TSRichard)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tsrichard/)
 
-<br>🌟 Projetos Relacionados:<br>
-<br>Analisador de Vendas - Projeto anterior do portfólio<br>
-<br>Próximo: Dashboard com Streamlit (em breve)<br>
+<br>🌟 Projetos Relacionados:  
+Analisador de Vendas - Projeto anterior do portfólio  
+Próximo: Dashboard com Streamlit (em breve)<br>
