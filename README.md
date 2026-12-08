@@ -130,4 +130,5 @@ Estudante de Sistemas de Informação apaixonado por tecnologia.
 
 🌟 Projetos Relacionados
 Analisador de Vendas - Projeto anterior do portfólio
+
 Próximo: Dashboard com Streamlit (em breve)
